@@ -80,3 +80,7 @@ button{
 input{
     width:500px;
 }
+
+#boczny p {
+    margin-left: 10px;
+}
